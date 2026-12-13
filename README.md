@@ -1,4 +1,6 @@
 > **Fork notice:** Fork of [wide-trace/open-higgsfield](https://github.com/wide-trace/open-higgsfield). Original authorship and license notices are preserved. See [ATTRIBUTION.md](ATTRIBUTION.md).
+>
+> **Portfolio scope:** This fork is retained for study and reference, not as an independently maintained or production-validated distribution. Review upstream changes and dependency security advisories before installing or deploying it. Do not use real credentials or sensitive data in demonstrations.
 
 # OpenHiggsfield AI — Open-Source Alternative to Higgsfield AI
 
