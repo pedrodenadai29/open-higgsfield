@@ -1,3 +1,5 @@
+> **Fork notice:** Fork of [wide-trace/open-higgsfield](https://github.com/wide-trace/open-higgsfield). Original authorship and license notices are preserved. See [ATTRIBUTION.md](ATTRIBUTION.md).
+
 # OpenHiggsfield AI — Open-Source Alternative to Higgsfield AI
 
 > **The free, open-source alternative to Higgsfield AI.** Generate images and
